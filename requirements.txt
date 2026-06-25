@@ -1,0 +1,8 @@
+numpy>=1.26
+pillow>=10.0
+scikit-learn>=1.4
+scikit-image>=0.22
+pytest>=8.0
+# Stretch only (a small CNN / transfer learning) — not needed for the core task:
+# torch>=2.2
+# torchvision>=0.17
